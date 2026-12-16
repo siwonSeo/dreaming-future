@@ -57,13 +57,13 @@ const MainPage = () => {
           <ul>
             <li>맞춤형 루틴 분배 (직장인/학생/주부)</li>
             <li>학습 분배 및 진도 관리</li>
-            <li>다양한 토픽 (자격증, 결혼 등) 추가</li>
+            <li>다양한 토픽 (자격증, 결혼, 재테크 등) 추가</li>
           </ul>
         </section>
       </main>
 
       <footer className="main-footer">
-        <p>&copy; 2024 꿈꾸는 어른이 프로젝트</p>
+        <p>&copy; 꿈꾸는 어른이 프로젝트</p>
       </footer>
     </div>
   );
